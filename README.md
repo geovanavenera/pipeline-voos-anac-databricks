@@ -1,10 +1,9 @@
 # Pipeline de voos da ANAC no Databricks
 
-Pipeline de dados com cerca de **1 milhão de voos** (agosto/2025 a julho/2026) para responder: **quais aeroportos, rotas e companhias mais atrasam no Brasil?**
+Projeto de Engenharia de Dados no Databricks com dados públicos de voos da ANAC, construí um pipeline de dados em arquitetura medalhão, com cerca de **1 milhão de voos** (agosto/2025 a julho/2026) para responder perguntas de negocio como: **quais aeroportos, rotas e companhias mais atrasam no Brasil?** A VoeBem Analytics é uma consultoria fictícia contratada por agências de viagem e seguradoras.
 
 **Tecnologias:** Databricks Free Edition, PySpark, SQL, Delta Lake, Unity Catalog, Lakeflow e Genie.
 
-> Projeto de estudo feito a partir da **Imersão Engenharia de Dados da Alura** (setembro/2026). Usei como referência o [repositório da turma](https://github.com/Alura-Imersao-Engenharia-de-dados-2026/projeto-aviacao-anac), de onde vêm os notebooks, o pipeline de qualidade, a modelagem da Gold e as consultas das perguntas. A VoeBem Analytics é uma empresa fictícia.
 
 ## O que fiz além do material
 
@@ -83,11 +82,6 @@ Configurei um agente que responde perguntas em português sobre a tabela `obt_vo
 7. Rode o notebook `09_governanca_gold`.
 8. Consulte `sql/perguntas/`.
 
-## Próximos passos
-
-- Migrar a Gold para dbt, com testes e documentação versionados.
-- Agendar a execução e fazer carga incremental dos novos meses.
-- Investigar o atraso internacional de Viracopos por tipo de operação (passageiros ou carga).
 
 ## Autora
 
